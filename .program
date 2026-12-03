@@ -1,0 +1,5 @@
+name: entropy
+version: 0.1.0
+author: @spacemany2k38
+description: Measure the Shannon entropy of files, streams, and strings
+type: cli-tool
